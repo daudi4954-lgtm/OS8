@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    text-align: center;
+}
+.header { padding: 20px; }
+.logo {
+    font-size: 32px;
+    font-weight: 700;
+    color: #009688;
+    margin: 0;
+}
+.main { padding: 20px; }
+.description {
+    font-size: 18px;
+    color: #444;
+    margin: 40px 0;
+}
+.order-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #00c853;
+    color: #fff;
+    padding: 15px 30px;
+    font-size: 20px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+.wa-icon { width: 24px; height: 24px; }
+.yellow-box {
+    background: #ffc107;
+    padding: 20px;
+    font-size: 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #000;
+}
+.footer {
+    margin-top: 40px;
+    padding: 20px;
+    background: #00897b;
+    color: white;
+    font-size: 18px;
+}
